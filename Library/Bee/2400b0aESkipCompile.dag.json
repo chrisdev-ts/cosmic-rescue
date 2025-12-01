@@ -1,0 +1,285 @@
+{
+  "Nodes": [
+    {
+      "Annotation": "all_tundra_nodes",
+      "DisplayName": null,
+      "Inputs": [],
+      "InputFlags": [],
+      "Outputs": [],
+      "OutputFlags": [],
+      "ToBuildDependencies": [
+        1,
+        2,
+        3
+      ],
+      "DebugActionIndex": 0
+    },
+    {
+      "Annotation": "ScriptAssemblies",
+      "DisplayName": null,
+      "Inputs": [],
+      "InputFlags": [],
+      "Outputs": [],
+      "OutputFlags": [],
+      "DebugActionIndex": 1
+    },
+    {
+      "Annotation": "BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json",
+      "DisplayName": "Extracting script serialization layouts",
+      "Action": "\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/netcorerun/netcorerun\" \"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Assembly-CSharp.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/CFXRDemo.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/CFXRRuntime.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/KinoBloom.Runtime.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Unity.TextMeshPro.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Unity.Timeline.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Unity.VisualScripting.Core.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Unity.VisualScripting.Flow.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/Unity.VisualScripting.State.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/UnityEngine.TestRunner.dll\" -a=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies/UnityEngine.UI.dll\" -a=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.ext.nunit@2.0.5/net40/unity-custom/nunit.framework.dll\" -a=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.testtools.codecoverage@1.2.5/lib/ReportGenerator/ReportGeneratorMerged.dll\" -a=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.visualscripting@1.8.0/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Managed/UnityEngine\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/NetStandard/EditorExtensions\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/NetStandard/Extensions/2.0.0\" -s=\"/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/NetStandard/ref/2.1.0\" -s=\"/home/chrisdev-ts/shpd/Library/ScriptAssemblies\" -s=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.ext.nunit@2.0.5/net40/unity-custom\" -s=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.testtools.codecoverage@1.2.5/lib/ReportGenerator\" -s=\"/home/chrisdev-ts/shpd/Library/PackageCache/com.unity.visualscripting@1.8.0/Runtime/VisualScripting.Flow/Dependencies/NCalc\" -o=\"Library/BuildPlayerData/Editor\" -rn=\"\" -tn=\"TypeDb-All.json\"",
+      "Inputs": [
+        "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/netcorerun/netcorerun",
+        "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe",
+        "Library/ScriptAssemblies/Assembly-CSharp.dll",
+        "Library/ScriptAssemblies/CFXRDemo.dll",
+        "Library/ScriptAssemblies/CFXRRuntime.dll",
+        "Library/ScriptAssemblies/KinoBloom.Runtime.dll",
+        "Library/ScriptAssemblies/Unity.TextMeshPro.dll",
+        "Library/ScriptAssemblies/Unity.Timeline.dll",
+        "Library/ScriptAssemblies/Unity.VisualScripting.Core.dll",
+        "Library/ScriptAssemblies/Unity.VisualScripting.Flow.dll",
+        "Library/ScriptAssemblies/Unity.VisualScripting.State.dll",
+        "Library/ScriptAssemblies/UnityEngine.TestRunner.dll",
+        "Library/ScriptAssemblies/UnityEngine.UI.dll",
+        "Library/PackageCache/com.unity.ext.nunit@2.0.5/net40/unity-custom/nunit.framework.dll",
+        "Library/PackageCache/com.unity.testtools.codecoverage@1.2.5/lib/ReportGenerator/ReportGeneratorMerged.dll",
+        "Library/PackageCache/com.unity.visualscripting@1.8.0/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
+      ],
+      "InputFlags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Outputs": [
+        "Library/BuildPlayerData/Editor/TypeDb-All.json"
+      ],
+      "OutputFlags": [
+        0
+      ],
+      "AllowUnexpectedOutput": true,
+      "Env": [],
+      "DebugActionIndex": 2
+    },
+    {
+      "Annotation": "ScriptAssembliesAndTypeDB",
+      "DisplayName": null,
+      "Inputs": [],
+      "InputFlags": [],
+      "Outputs": [],
+      "OutputFlags": [],
+      "ToBuildDependencies": [
+        1,
+        2
+      ],
+      "DebugActionIndex": 3
+    }
+  ],
+  "FileSignatures": [
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.BuildTools.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.CSharpSupport.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Core.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.DotNet.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.NativeProgramSupport.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Stevedore.Program.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.TinyProfiler2.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Toolchain.GNU.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Toolchain.LLVM.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Toolchain.VisualStudio.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Toolchain.Xcode.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.Tools.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.TundraBackend.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Bee.VisualStudioSolution.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/BeeBuildProgramCommon.Data.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/BeeBuildProgramCommon.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Newtonsoft.Json.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/NiceIO.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/PlayerBuildProgramLibrary.Data.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/PlayerBuildProgramLibrary.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/ScriptCompilationBuildProgram.Data.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/ScriptCompilationBuildProgram.exe"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/SharpYaml.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Api.Attributes.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Cecil.Mdb.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Cecil.Pdb.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Cecil.Rocks.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Cecil.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.IL2CPP.Api.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.IL2CPP.Bee.BuildLogic.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.Data.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Linker.Api.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/Unity.Options.dll"
+    },
+    {
+      "File": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline/UnityEditor.iOS.Extensions.Xcode.dll"
+    },
+    {
+      "File": "Library/Bee/2400b0aESkipCompile-inputdata.json"
+    }
+  ],
+  "StatSignatures": [
+    {
+      "File": "Assets/csc.rsp"
+    },
+    {
+      "File": "Assets/mcs.rsp"
+    },
+    {
+      "File": "Library/Bee/2400b0aESkipCompile-inputdata.json"
+    },
+    {
+      "File": "Library/PackageCache/com.unity.ext.nunit@2.0.5/net40/unity-custom/nunit.framework.dll"
+    },
+    {
+      "File": "Library/PackageCache/com.unity.testtools.codecoverage@1.2.5/lib/ReportGenerator/ReportGeneratorMerged.dll"
+    },
+    {
+      "File": "Library/PackageCache/com.unity.visualscripting@1.8.0/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Assembly-CSharp.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/CFXRDemo.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/CFXRRuntime.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/KinoBloom.Runtime.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Unity.TextMeshPro.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Unity.Timeline.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Unity.VisualScripting.Core.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Unity.VisualScripting.Flow.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/Unity.VisualScripting.State.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/UnityEngine.TestRunner.dll"
+    },
+    {
+      "File": "Library/ScriptAssemblies/UnityEngine.UI.dll"
+    }
+  ],
+  "GlobSignatures": [
+    {
+      "Path": "/home/chrisdev-ts/Unity/Hub/Editor/2023.2.20f1/Editor/Data/Tools/BuildPipeline"
+    }
+  ],
+  "ContentDigestExtensions": [
+    ".rsp",
+    ".dll",
+    ".exe",
+    ".pdb",
+    ".json"
+  ],
+  "StructuredLogFileName": "Library/Bee/tundra.log.json",
+  "StateFileName": "Library/Bee/TundraBuildState.state",
+  "StateFileNameTmp": "Library/Bee/TundraBuildState.state.tmp",
+  "StateFileNameMapped": "Library/Bee/TundraBuildState.state.map",
+  "ScanCacheFileName": "Library/Bee/tundra.scancache",
+  "ScanCacheFileNameTmp": "Library/Bee/tundra.scancache.tmp",
+  "DigestCacheFileName": "Library/Bee/tundra.digestcache",
+  "DigestCacheFileNameTmp": "Library/Bee/tundra.digestcache.tmp",
+  "CachedNodeOutputDirectoryName": "Library/Bee/CachedNodeOutput",
+  "EmitDataForBeeWhy": 0,
+        "NamedNodes": {
+          "all_tundra_nodes": 0,
+          "ScriptAssemblies": 1,
+          "ScriptAssembliesAndTypeDB": 3
+        }
+,  "DefaultNodes": [
+    0
+  ],
+  "SharedResources": [],
+  "Scanners": [],
+  "Identifier": "Library/Bee/2400b0aESkipCompile.dag.json",
+  "PayloadsFile": "/home/chrisdev-ts/shpd/Library/Bee/2400b0aESkipCompile.dag.payloads",
+  "RelativePathToRoot": "../.."
+}
